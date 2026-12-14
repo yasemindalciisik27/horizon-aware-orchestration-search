@@ -4,10 +4,6 @@
 
 **When to Trust Validation Evidence in Long-Term Forecasting**
 
-**Yasemin DALCI ISIK** [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1747--8746-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1747-8746)
-
-Ostim Technical University, Ankara, Türkiye
-
 [![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.11](https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![CUDA 12.8](https://img.shields.io/badge/CUDA-12.8-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
@@ -202,23 +198,8 @@ unzip archive/run_logs.zip                                   # Windows: Expand-A
 
 ## Citation
 
-The accompanying paper has not been published yet. Until then, please cite this repository:
-
-```bibtex
-@misc{dalciisik_haos,
-  title  = {Horizon-Aware Orchestration Search: When to Trust Validation Evidence in Long-Term Forecasting},
-  author = {Dalci Isik, Yasemin},
-  year   = {2026},
-  note   = {Code and results}
-}
-```
-
-GitHub also offers a ready citation through **"Cite this repository"** (from `CITATION.cff`).
-
-## Acknowledgments
-
-The author thanks Ilker YONCACI (Ostim Technical University) for designing the study, supervising the work and
-critically revising the manuscript.
+The accompanying paper is under double-blind review, so author information is withheld. The citation will be added
+after the review.
 
 ## License
 
