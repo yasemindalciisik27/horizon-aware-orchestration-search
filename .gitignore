@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# datasets (not redistributed, see data/README.md)
+data/*.csv
+
+# large generated files
+results/**/preds/
+*.npy
+outputs/
+
+# extracted archive
+logs/
+results/**/runs*.jsonl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
