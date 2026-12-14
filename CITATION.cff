@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository."
+type: software
+title: "Horizon-Aware Orchestration Search: When to Trust Validation Evidence in Long-Term Forecasting"
+authors:
+  - family-names: "Dalci Isik"
+    given-names: "Yasemin"
+    orcid: "https://orcid.org/0009-0000-1747-8746"
+    affiliation: "Ostim Technical University, Ankara, Türkiye"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - long-term time series forecasting
+  - model selection
+  - forecast combination
+  - distribution shift
+  - PatchTST
